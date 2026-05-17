@@ -1,0 +1,6 @@
+Student Performance Report
+____________________
+
+Student Name: malak
+Score: 80.0
+Status: Passed
